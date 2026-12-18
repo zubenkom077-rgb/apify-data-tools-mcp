@@ -1,0 +1,36 @@
+{
+  "name": "apify-data-tools-mcp",
+  "version": "0.1.0",
+  "description": "MCP server wrapping 5 Apify Actors: EU tenders, GPU cloud pricing, AI pricing, Czech company registry, SEC EDGAR filings",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "apify-data-tools-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "start:http": "node src/index.js --http",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "eu-tenders",
+    "gpu-pricing",
+    "sec-edgar",
+    "company-registry"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.zubenkom077-rgb/apify-data-tools-mcp"
+}
