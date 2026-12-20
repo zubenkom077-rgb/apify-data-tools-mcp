@@ -71,6 +71,12 @@ APIFY_TOKEN=apify_api_... MCP_AUTH_TOKEN=change-me PORT=8080 npm run start:http
 npm test   # mock-based: no network, no real token needed
 ```
 
+## Glama listing
+
+[![zubenkom077-rgb/apify-data-tools-mcp MCP server](https://glama.ai/mcp/servers/zubenkom077-rgb/apify-data-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zubenkom077-rgb/apify-data-tools-mcp)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/zubenkom077-rgb/apify-data-tools-mcp), where you can browse its tools, check its score, and test it online using the MCP Inspector.
+
 ## License
 
 MIT
