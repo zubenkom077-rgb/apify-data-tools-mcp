@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "apify-data-tools",
+  "version": "0.1.0",
+  "description": "Live-data tools for AI agents: EU tenders (TED), GPU cloud pricing, AI pricing, Czech company registry (ARES), SEC EDGAR filings — via Apify Actors on your own Apify account.",
+  "author": { "name": "Oleh Sedko" },
+  "repository": "https://github.com/zubenkom077-rgb/apify-data-tools-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "apify", "eu-tenders", "gpu-pricing", "sec-edgar", "company-registry"]
+}
